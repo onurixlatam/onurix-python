@@ -1,5 +1,7 @@
 # Ejemplos de Cliente API de Onurix con Python
 
+[![CI](https://github.com/onurixlatam/onurix-python/actions/workflows/ci.yml/badge.svg)](https://github.com/onurixlatam/onurix-python/actions/workflows/ci.yml)
+
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![Requests](https://img.shields.io/badge/Requests-2.28.1+-000000?style=flat&logo=python&logoColor=white)](https://docs.python-requests.org/en/latest/)
 
