@@ -93,7 +93,7 @@ A continuación, se detalla cada endpoint de ejemplo y el método HTTP que utili
 | :------------------------------- | :------------ | :-------------------------------------------------------------- |
 | `SendWhatsApp2FA.py`             | `POST (JSON)` | Envía un mensaje de WhatsApp con un código de verificación 2FA. |
 | `WhatsAppGeneralSend.py`         | `POST (JSON)` | Envía un mensaje de WhatsApp usando una plantilla.              |
-| `SendWhatsAppWithoutTemplate.py` | `POST (JSON)` | Envía un mensaje de WhatsApp sin usar una plantilla.            |
+| `SendWhatsAppWithoutTemplate.py` | `POST (JSON)` | Envía un mensaje de WhatsApp sin usar una plantilla: texto, imagen, documento, video o audio. |
 
 ## 📖 Uso
 
@@ -160,7 +160,7 @@ Para usar los ejemplos, necesitas reemplazar los valores de los placeholders (`A
 | **WhatsApp** | `templateId`         | ID de la plantilla de WhatsApp aprobada por Meta.               |
 | **WhatsApp** | `data`               | Un objeto JSON con los valores para la plantilla.               |
 | **WhatsApp** | `from_phone_meta_id` | ID del número de teléfono de origen (registrado en Meta).       |
-| **WhatsApp** | `message`            | Objeto JSON que contiene el tipo y valor del mensaje a enviar.  |
+| **WhatsApp** | `message`            | Objeto JSON con el tipo (`text`, `image`, `document`, `video` o `audio`) y el valor del mensaje. Para un archivo, el valor es un objeto con `link` o `meta_media_id`. |
 
 ### Ejemplo de parámetros para `SMS/SendSMS.py`
 
