@@ -159,7 +159,7 @@ Para usar los ejemplos, necesitas reemplazar los valores de los placeholders (`A
 | **URL**      | `alias`              | (Opcional) Alias personalizado para la URL corta.               |
 | **WhatsApp** | `templateId`         | ID de la plantilla de WhatsApp aprobada por Meta.               |
 | **WhatsApp** | `data`               | Un objeto JSON con los valores para la plantilla.               |
-| **WhatsApp** | `from_phone_meta_id` | ID del número de teléfono de origen (registrado en Meta).       |
+| **WhatsApp** | `phone-sender-id`    | ID del número remitente registrado en Meta. |
 | **WhatsApp** | `message`            | Objeto JSON con el tipo (`text`, `image`, `document`, `video` o `audio`) y el valor del mensaje. Para un archivo, el valor es un objeto con `link` o `meta_media_id`. |
 
 ### Ejemplo de parámetros para `SMS/SendSMS.py`
